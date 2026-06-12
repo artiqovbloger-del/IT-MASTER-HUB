@@ -1,0 +1,212 @@
+/* ================= GLOBAL ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #0f172a;
+  color: #fff;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background: #111827;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #38bdf8;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #38bdf8;
+}
+
+#modeToggle {
+  background: #38bdf8;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* ================= HERO ================= */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 50px;
+}
+
+.hero-text h1 {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.hero-text p {
+  margin-bottom: 20px;
+  color: #cbd5e1;
+}
+
+.hero-buttons .btn {
+  padding: 10px 20px;
+  background: #38bdf8;
+  border: none;
+  color: black;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.hero-buttons .btn-outline {
+  padding: 10px 20px;
+  border: 1px solid #38bdf8;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+}
+
+/* ================= SECTION ================= */
+.section {
+  padding: 80px 50px;
+  text-align: center;
+}
+
+.section h2 {
+  font-size: 30px;
+  margin-bottom: 40px;
+}
+
+.dark {
+  background: #111827;
+}
+
+/* ================= CARDS ================= */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #1f2937;
+  padding: 20px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  background: #38bdf8;
+  color: black;
+}
+
+/* ================= SKILLS ================= */
+.skills {
+  max-width: 600px;
+  margin: auto;
+  text-align: left;
+}
+
+.skill {
+  margin-bottom: 20px;
+}
+
+.bar {
+  background: #374151;
+  height: 10px;
+  border-radius: 10px;
+}
+
+.progress {
+  height: 10px;
+  border-radius: 10px;
+  background: #38bdf8;
+}
+
+.html { width: 90%; }
+.css { width: 85%; }
+.js { width: 80%; }
+.python { width: 70%; }
+
+/* ================= STATS ================= */
+.stats-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+}
+
+.stat {
+  background: #1f2937;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* ================= NEWS ================= */
+.news {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.news-card {
+  background: #1f2937;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* ================= FORM ================= */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: auto;
+  gap: 10px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+}
+
+.contact-form button {
+  background: #38bdf8;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+/* ================= FOOTER ================= */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #111827;
+}
